@@ -1,0 +1,6 @@
+{
+  "name": "muriex",
+  "description": "Trình phát nhạc MP3 giao diện tối đơn giản, chọn nhạc từ thiết bị, tua nhanh và lặp lại liên tục hoặc tự chuyển bài.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
